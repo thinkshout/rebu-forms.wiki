@@ -1,7 +1,7 @@
 ## Overview
 This documentation allows RebuildingTogether to update donation pages with embedded Form Assembly Forms without losing the custom theming of the form. It's important that this process is followed each time a donation form is added or updated. The Drupal WYSIWYG editor will alter the embedded form code each time the page is edited and following this procedure will allow you to retain the correct theming.  
 
-## Copy source code each time you edit
+## Editing Steps
 1. Always copy from the source code. If the page is edited, Drupal strips the markup from the page automatically. The source code for the form is located [here](https://github.com/thinkshout/rebu-forms/blob/master/donation.html). 
 
 ![](https://user-images.githubusercontent.com/543800/32511054-7d91013c-c3a7-11e7-9735-5fe2dceee250.png)
